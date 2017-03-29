@@ -28,7 +28,9 @@ Zur manuellen Installation des Plugins, wird ein Serverzugang wie FTP oder SSH b
 
 Fügt eine Liste aller Kategorien ein.
 
-    {SpecialMenu|if|<category>|<content>}
+```
+{SpecialMenu|if|<category>|<content>}
+```
 
 Fügt Inhalt abhängig von einer Kategorie ein.
 
@@ -37,7 +39,9 @@ Kategorie, die aktiv sein muss
 2. Parameter `<content>`:
 Inhalt, welcher eingefügt wird, wenn die `<category>` aktiv ist
 
-    {SpecialMenu|ifnot|<category>|<content>}
+```
+{SpecialMenu|ifnot|<category>|<content>}
+```
 
 Fügt Inhalt abhängig von einer Kategorie ein.
 
@@ -46,7 +50,9 @@ Kategorie, die inaktiv sein muss
 2. Parameter `<content>`:
 Inhalt, welcher eingefügt wird, wenn die `<category>` nicht aktiv ist
 
-    {SpecialMenu|pages|<category>}
+```
+{SpecialMenu|pages|<category>}
+```
 
 Fügt eine Liste der Seiten einer Kategorie ein.
 
